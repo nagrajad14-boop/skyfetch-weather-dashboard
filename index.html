@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>SkyFetch</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>SkyFetch</h1>
+
+    <!-- Search Section -->
+    <div class="search-box">
+        <input type="text" id="cityInput" placeholder="Enter city name">
+        <button id="searchBtn">Search</button>
+    </div>
+
+    <!-- Recent Searches -->
+    <div class="recent-searches">
+        <h3>Recent Searches</h3>
+        <div id="recentContainer"></div>
+        <button id="clearBtn">Clear History</button>
+    </div>
+
+    <!-- Weather Card -->
+    <div id="weather-card">
+        <h2 id="city"></h2>
+        <p id="temp"></p>
+        <p id="desc"></p>
+        <img id="icon" />
+    </div>
+
+    <!-- Forecast -->
+    <div id="forecast" class="forecast-container"></div>
+
+    <!-- Messages -->
+    <div id="message"></div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+<script src="app.js"></script>
+
+</body>
+</html>
